@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.cukkoo.sheepsculptor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SheepEntityMixin"
+  ],
+  "client": [
+    "EntityRendererMixin",
+    "MinecraftClientMixin",
+    "SheepWoolFeatureRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

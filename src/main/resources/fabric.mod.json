@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "sheepsculptor",
+  "version": "${version}",
+  "name": "Sheep Sculptor",
+  "description": "Sculpt, add, and paint sheep wool voxel by voxel.",
+  "authors": [
+    "Cukkoo"
+  ],
+  "contact": {
+    "homepage": "[https://github.com/Cukkoo12/sheep-sculptor](https://github.com/Cukkoo12/sheep-sculptor)",
+    "sources": "[https://github.com/Cukkoo12/sheep-sculptor](https://github.com/Cukkoo12/sheep-sculptor)",
+    "issues": "[https://github.com/Cukkoo12/sheep-sculptor/issues](https://github.com/Cukkoo12/sheep-sculptor/issues)"
+  },
+  "icon": "assets/sheepsculptor/icon.png",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cukkoo.sheepsculptor.SheepSculptorMod"
+    ],
+    "client": [
+      "com.cukkoo.sheepsculptor.SheepSculptorClient"
+    ]
+  },
+  "mixins": [
+    "sheepsculptor.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

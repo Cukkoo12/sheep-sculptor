@@ -1,0 +1,26 @@
+{
+  "shape.sheepsculptor.single": "Single",
+  "shape.sheepsculptor.cube": "Cube",
+  "shape.sheepsculptor.sphere": "Sphere",
+  "shape.sheepsculptor.line_h": "H. Line",
+  "shape.sheepsculptor.line_v": "V. Line",
+  "shape.sheepsculptor.plane": "Plane",
+  "shape.sheepsculptor.tunnel": "Tunnel",
+  "shape.sheepsculptor.cross": "Cross",
+
+  "screen.sheepsculptor.radial.title": "Sculpt Menu",
+  "hud.sheepsculptor.size": "Size: %s",
+  "hud.sheepsculptor.length": "Length: %s",
+  "hud.sheepsculptor.selected": "[%s] Size: %s | Length: %s",
+  "hud.sheepsculptor.hint": "Scroll / L-Click: Size (1-4)   |   Shift+Scroll / R-Click: Length (1-6)",
+
+  "message.sheepsculptor.baby_freeze": "Baby sheep cannot be frozen!",
+  "message.sheepsculptor.baby_sculpt": "Baby sheep cannot be sculpted!",
+  "message.sheepsculptor.frozen": "Sheep frozen! Sneak + Right-click with shears to start sculpting.",
+  "message.sheepsculptor.unfrozen": "Sheep unfrozen!",
+  "message.sheepsculptor.freeze_first": "Freeze the sheep with a stick first!",
+  "message.sheepsculptor.sculpt_on": "Sculpt mode ON! Shears to carve, wool to add, dye to paint.",
+  "message.sheepsculptor.sculpt_off": "Sculpting finished! Right-click with a stick to unfreeze.",
+  "message.sheepsculptor.open_sculpt_hint": "Sneak + Right-click with shears to open sculpt mode!",
+  "message.sheepsculptor.open_paint_hint": "Open sculpt mode (Sneak + Shears) first to paint regions!"
+}

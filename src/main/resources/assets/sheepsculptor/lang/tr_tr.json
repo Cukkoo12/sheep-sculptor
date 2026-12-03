@@ -1,0 +1,26 @@
+{
+  "shape.sheepsculptor.single": "Tekli",
+  "shape.sheepsculptor.cube": "Küp",
+  "shape.sheepsculptor.sphere": "Küre",
+  "shape.sheepsculptor.line_h": "Yatay Şerit",
+  "shape.sheepsculptor.line_v": "Dikey Şerit",
+  "shape.sheepsculptor.plane": "Yüzey",
+  "shape.sheepsculptor.tunnel": "Tünel",
+  "shape.sheepsculptor.cross": "Artı",
+
+  "screen.sheepsculptor.radial.title": "Kırkma Menüsü",
+  "hud.sheepsculptor.size": "Boyut: %s",
+  "hud.sheepsculptor.length": "Uzunluk: %s",
+  "hud.sheepsculptor.selected": "[%s] Boyut: %s | Uzunluk: %s",
+  "hud.sheepsculptor.hint": "Tekerlek / Sol Tık: Boyut (1-4)   |   Shift+Tekerlek / Sağ Tık: Uzunluk (1-6)",
+
+  "message.sheepsculptor.baby_freeze": "Yavru koyunlar dondurulamaz!",
+  "message.sheepsculptor.baby_sculpt": "Yavru koyunlar kırkılamaz!",
+  "message.sheepsculptor.frozen": "Koyun donduruldu! Eğilip makasla sağ tıklayarak kırkma modunu aç.",
+  "message.sheepsculptor.unfrozen": "Koyun serbest bırakıldı!",
+  "message.sheepsculptor.freeze_first": "Önce çomak ile koyunu dondur!",
+  "message.sheepsculptor.sculpt_on": "Kırkma modu açıldı! Makasla oy, yünle ekle, boyayla boya.",
+  "message.sheepsculptor.sculpt_off": "Kırkma tamamlandı! Sopa ile sağ tıklayıp hareket ettirebilirsin.",
+  "message.sheepsculptor.open_sculpt_hint": "Kırkma modunu açmak için eğilip makasla sağ tıkla!",
+  "message.sheepsculptor.open_paint_hint": "Bölgesel boyama için önce eğilip makasla kırkma modunu aç!"
+}
