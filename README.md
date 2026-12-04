@@ -1,38 +1,36 @@
 # Sheep Sculptor
 
-A **Minecraft 1.21.1 (Fabric)** mod that lets you freeze sheep and sculpt, extend, and paint their wool voxel by voxel, similar to *Chisels & Bits*.
+Sheep Sculptor lets you freeze sheep and carve, build, or paint their wool voxel by voxel in Minecraft 1.21.1 (Fabric).
 
-## Showcase
-
-https://www.youtube.com/watch?v=fiTOzehCj6A
-
-![Sculpted Sheep](https://raw.githubusercontent.com/Cukkoo12/sheep-sculptor/main/media/koyun.png)
-
-![Voxel Sculpting](https://raw.githubusercontent.com/Cukkoo12/sheep-sculptor/main/media/kesme.png)
-
-![Radial Brush Menu](https://raw.githubusercontent.com/Cukkoo12/sheep-sculptor/main/media/menu.png)
+[![Sheep Sculptor Showcase](https://img.youtube.com/vi/fiTOzehCj6A/hqdefault.jpg)](https://www.youtube.com/watch?v=fiTOzehCj6A)
 
 ## Features
-- **Voxel Wool Sculpting:** Carve body, head, and all 4 legs with exact vanilla `sheep_fur.png` textures and animations preserved.
-- **Unlimited Wool Building:** Add wool back or extend beyond the vanilla sheep silhouette with natural wool shade variation.
-- **Regional Painting:** Paint individual voxels with any dye color.
-- **Radial Brush Menu:** Hold **Middle Click** to pick from 8 brush shapes (*Single, Cube, Sphere, H. Line, V. Line, Plane, Tunnel, Cross*), plus adjustable **Size (1-4)** and **Length (1-6)**.
-- **Full Persistence & Multiplayer:** Saves to NBT and syncs over Fabric networking.
-- **Languages:** English (`en_us`) & Turkish (`tr_tr`).
+- Carve wool on the body, head, and all four legs while keeping vanilla textures and walking animations.
+- Add wool back or extend past the default sheep shape with subtle wool shade variation.
+- Paint individual voxels with any vanilla dye.
+- Pick from 8 brush shapes (Single, Cube, Sphere, H. Line, V. Line, Plane, Tunnel, Cross) and adjust Size (1-4) and Length (1-6) using a radial menu.
+- Saves to NBT and syncs in multiplayer.
+- Includes English and Turkish translations.
+
+![Voxel Sculpting](https://raw.githubusercontent.com/Cukkoo12/sheep-sculptor/main/media/kesme.png)
 
 ## Controls
 | Action | Control |
 | :--- | :--- |
-| Freeze / Unfreeze sheep | **Stick** + Right-Click |
-| Toggle sculpt mode | **Sneak + Shears** + Right-Click |
-| Carve wool | **Shears** + Right-Click |
-| Add wool | **Any Wool Block** + Right-Click |
-| Paint wool | **Any Dye** + Right-Click |
-| Open brush wheel | Hold **Middle Click** (with Shears, Wool, or Dye) |
-| Adjust brush size / length | **Scroll / L-Click** (Size), **Shift + Scroll / R-Click** (Length) |
+| Freeze or unfreeze sheep | Right-click with a Stick |
+| Toggle sculpt mode | Sneak + Right-click with Shears |
+| Carve wool | Right-click with Shears |
+| Add wool | Right-click with any Wool block |
+| Paint voxels | Right-click with any Dye |
+| Open brush menu | Hold Middle Click (with Shears, Wool, or Dye) |
+| Change Size / Length | Scroll or Left-Click (Size), Shift + Scroll or Right-Click (Length) |
+
+![Radial Brush Menu](https://raw.githubusercontent.com/Cukkoo12/sheep-sculptor/main/media/menu.png)
+
+![Sculpted Sheep](https://raw.githubusercontent.com/Cukkoo12/sheep-sculptor/main/media/koyun.png)
 
 ## Building
-Requires **Java 21** and **Fabric API** (`1.21.1`).
+Requires Java 21 and Fabric API (1.21.1).
 
 ~~~bash
 ./gradlew build
