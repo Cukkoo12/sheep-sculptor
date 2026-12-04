@@ -2,7 +2,9 @@
 
 Sheep Sculptor lets you freeze sheep and carve, build, or paint their wool voxel by voxel in Minecraft 1.21.1 (Fabric).
 
-[![Sheep Sculptor Showcase](https://img.youtube.com/vi/fiTOzehCj6A/hqdefault.jpg)](https://www.youtube.com/watch?v=fiTOzehCj6A)
+[![Sheep Sculptor Showcase](https://raw.githubusercontent.com/Cukkoo12/sheep-sculptor/main/media/video_thumb.png)](https://www.youtube.com/watch?v=fiTOzehCj6A)
+
+**[Watch Showcase Video on YouTube](https://www.youtube.com/watch?v=fiTOzehCj6A)**
 
 ## Features
 - Carve wool on the body, head, and all four legs while keeping vanilla textures and walking animations.
